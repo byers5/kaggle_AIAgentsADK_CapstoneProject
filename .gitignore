@@ -1,0 +1,22 @@
+# Mac file
+.DS_Store
+
+# Python-generated files
+planner_agent/__pycache__/
+__pycache__/
+
+# Virtual environments
+.venv
+venv
+
+# Work in progress
+*.zip
+**/*.zip
+*.jpg
+log.txt
+
+# Environemnt files
+.env
+
+# Test history
+planner_agent/.adk/eval_history/

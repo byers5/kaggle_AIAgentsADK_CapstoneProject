@@ -1,0 +1,219 @@
+{
+  "eval_set_id": "planner_weather_quebec_montreal",
+  "name": "planner_weather_quebec_montreal",
+  "eval_cases": [
+    {
+      "eval_id": "planner_weather_quebec_montreal",
+      "conversation": [
+        {
+          "invocation_id": "e-1136377e-f431-4691-8b1c-95f20c9ca0cb",
+          "user_content": {
+            "parts": [
+              {
+                "text": "I will stay 2 days in Quebec city, Canada in November 22-23 and November 24 in Montreal you suggest me some activities?"
+              }
+            ],
+            "role": "user"
+          },
+          "final_response": {
+            "parts": [
+              {
+                "text": "Quebec City, Canada\n- November 22, 2025 (-0.6°C, 1.83mm):\n\t- AM: Visit the Notre-Dame de Québec Basilica-Cathedral\n\t- PM: Explore the indoor shops and restaurants of Old Quebec\n\t- Night: Enjoy a warm meal at a cozy restaurant in Place Royale\n- November 23, 2025 (-4.9°C, 0mm):\n\t- AM: Discover the Plains of Abraham and its museum\n\t- PM: Wander through the charming streets of Petit Champlain\n\t- Night: Experience the vibrant atmosphere of a local pub or a live music venue\n\nMontreal, Canada\n- November 24, 2025 (0.3°C, 0mm):\n\t- AM: Explore the underground city (RESO) and its various shops\n\t- PM: Visit the Notre-Dame Basilica of Montreal and stroll through Old Montreal\n\t- Night: Indulge in Montreal's diverse culinary scene at a fine dining restaurant",
+                "thought_signature": "CqsGAePx_16zPZ9x3PJazyzuQMERxXP0cfqvzWmcfYqSARV9duDwxg6D0g1oiI88afFbruUO-MCpnLerZxW9Urv_TU7UjmXtOb_JdHGNblc5hQk5_69KjrBj9ZxJpG7sOWXns949ACH7OKmTbaDzqm1dSSROb115bew1CdkNOuQupQ5JmEKxeO3HUo6FbMC0VkVAS5C_hU6Nb5ESzAjtmiLBlYxTx2LTmXL1-k1mBuHyucva-7Jvlr8wCCxrN62RDdpUdnbjMJnPAM2Jld4Rgmg2VWm4rYYsFKjgU-gJ4mMmpBSlrV2MCOVvbLo0ESVGb9ObPNBLILE5eKPfEbOFnhw8cas9NzX4FSBw4Zro45bw-XN_goCodu2vHBqiTse7dxQoz2lHd5wDtevhFICROKP7xUZTzGnrTSzj30sLN-eMnEQ4GCQHcfmOV9NGjeTZamkU7ftFhtLvtXitB-RfAQtRISSHPp_IVGj4viCEn1frC0yiIqK1H4DabNn0D4-zDbdbd4t9HDYCFfyc0bNd1vXSqO3KH9mP76tVwuWe95rkMoa91GPQR-0B7WFgXqD-XMNaqtOiEMDs9VjYon-YSWSp0uGAZA0zeCjq_sLRXT2de7OM-FhiTzfNW4XvKTYPt3DpZmpoiMnBTtEfZyy0vuK5ZR00awwvTcR8Xzfq_anLxBuqQLw9tHmRgXjRrA3JFBkab1Na6lg-mVvaPjhfIZ4ZAvX2iG9565cbg6FIRxWlKd-vF2_A5iZ2P_AdraKJ0DXNydc-dx3hJzju3ZiuEvuWRWCMogGJxAznSbV2SOdTu52OsHyD7usyR4BbJK8Sg59MSSM58cPQYDaoP6G79ayCj_CvKvEdYT7hnjjtXEy7xZ2-SkwCKKa6yrjejoavOCdnVyg2n_pANP-THbxrMcw3eywSTYN6iIjbJCApFtwzalQuXjrpp069C7aQUWAjDsndDC05tBTwpI3vGUfdFPE6y8sk3owQ71dvw0jw-JvU54Q8D73-Upc9LZQrSA8DQjubvEHBR3x-2Tc0_pdaE3Zz0BhbOdnGaTb2aAfDRG4TGl0wmjrBSMnQXyoU5Q=="
+              }
+            ],
+            "role": "model"
+          },
+          "intermediate_data": {
+            "invocation_events": [
+              {
+                "author": "agents",
+                "content": {
+                  "parts": [
+                    {
+                      "function_call": {
+                        "id": "adk-15af23c6-795f-4faa-87c5-085e1c8eacf0",
+                        "args": {
+                          "query": "I will stay 2 days in Quebec city, Canada in November 22-23 and November 24 in Montreal you suggest me some activities?"
+                        },
+                        "name": "analyze_query"
+                      },
+                      "thought_signature": "Cr8CAePx_15Wz-CXAJuS7z55r_xO11ewYskoukvGohKDfRuSm-glR8fozhSR2Guam5EuKOf9ci9ZsdAyYeky7DMednlQsaTQE5T2-kcJSX2UEiO1fqSKnDtS2Pg92nsXrwqy3IyBK3zqF3_LPqRijE51yWhwPYyBGOpNyD1QZs_H73W745jFTMuMtlmSS82PGtDckixpXc1kycgDaMflPiFVuKAkEJEgniSLYgzBtEkmcPxuVPIqKVlQbirymYUuaaP73HIWR93mmt3MhFcLHUbEHGqt_iAx-AUpgTGLY1Dq30ppJ-k-8RtH9u_3odmg7FSMWgyauiUv9UZDjzHWa12emLE12Y0QoW0XbJ6QzetDiZkRQ8knInXj86MjA97jC0Lx53OLhmRIAK9_QA4CGGMFQg_6w0TdMGLbFhZ5bkU76g=="
+                    }
+                  ],
+                  "role": "model"
+                }
+              },
+              {
+                "author": "agents",
+                "content": {
+                  "parts": [
+                    {
+                      "function_response": {
+                        "id": "adk-15af23c6-795f-4faa-87c5-085e1c8eacf0",
+                        "name": "analyze_query",
+                        "response": {
+                          "result": "{\n  \"destinations\": [\n    {\n      \"location\": \"Quebec City, Canada\",\n      \"dates\": [\n        \"2025-11-22T00:00:00Z\",\n        \"2025-11-23T00:00:00Z\"\n      ],\n      \"duration_days\": 2\n    },\n    {\n      \"location\": \"Montreal, Canada\",\n      \"dates\": [\n        \"2025-11-24T00:00:00Z\"\n      ],\n      \"duration_days\": 1\n    }\n  ],\n  \"activity_type\": null\n}"
+                        }
+                      }
+                    }
+                  ],
+                  "role": "user"
+                }
+              },
+              {
+                "author": "agents",
+                "content": {
+                  "parts": [
+                    {
+                      "function_call": {
+                        "id": "adk-0ec8b415-1277-460f-8fba-dc6d7bd4e63f",
+                        "args": {
+                          "city_country_name": "Quebec City, Canada"
+                        },
+                        "name": "get_latitude_longitude_from_city"
+                      },
+                      "thought_signature": "CtYCAePx_16zrSKFpvunix92zZNiwRZFb396fb-zf7TEPi7_ywzUkGZA1wTmdbeFjmOkHzWFN-Bmi2fVGZgs2wSsNBDozQBdS6LrsoEf1D0YHaauyiqdFyDUGvgU87Vbmk8vBuZ19veS4PFkrWuSycbdtqer2hjybL-y8oDhhcOZDas1ranq9wnLtiV_GjmK4NhENFpgNopuwFAPoAhFQmbr3c7Wrz9ZOlZvOUfz_nieIXcNMZmCz0Z0JDxuvYdytCqcz28CJtgez4H-J3MZB_3-G3_XiohIEj7DqHS_ZdOW6Dtcn3qYFRxoNfo0lD_j7AhsROayq5QrUmhWkOlw7ucqDlyWbMRCHXBD-l_mAmAHeVeBoEAnnt7kAOdMm-EgzxDnWCDocexutv4aAS9zrPQyVU-H_rNUrT8Lf9HO4wa3G9Yc6rH7TdkznivtnWWyXWAd7mmlIjeH"
+                    },
+                    {
+                      "function_call": {
+                        "id": "adk-4c90d7d7-3922-448b-ad84-dbc263f5faa6",
+                        "args": {
+                          "city_country_name": "Montreal, Canada"
+                        },
+                        "name": "get_latitude_longitude_from_city"
+                      }
+                    }
+                  ],
+                  "role": "model"
+                }
+              },
+              {
+                "author": "agents",
+                "content": {
+                  "parts": [
+                    {
+                      "function_response": {
+                        "id": "adk-0ec8b415-1277-460f-8fba-dc6d7bd4e63f",
+                        "name": "get_latitude_longitude_from_city",
+                        "response": {
+                          "result": "46.8137431,-71.2084061"
+                        }
+                      }
+                    },
+                    {
+                      "function_response": {
+                        "id": "adk-4c90d7d7-3922-448b-ad84-dbc263f5faa6",
+                        "name": "get_latitude_longitude_from_city",
+                        "response": {
+                          "result": "45.5031824,-73.5698065"
+                        }
+                      }
+                    }
+                  ],
+                  "role": "user"
+                }
+              },
+              {
+                "author": "agents",
+                "content": {
+                  "parts": [
+                    {
+                      "function_call": {
+                        "id": "adk-9407a1b3-2b0e-4676-906c-6e800152fb1c",
+                        "args": {
+                          "dateutc": "2025-11-22T20:00:00.000Z",
+                          "location": "46.8137431,-71.2084061"
+                        },
+                        "name": "get_weather_data"
+                      },
+                      "thought_signature": "CvADAePx_16qeA9nC4XSaV96V44tf_dnqjd3fdSQ9pxq-frOY0ankynlVv0lP4PKDVrSlFzjMfg8-BfVp5tVGdu0Fvn6FDISeS74Gfl_olV4cM39QXdXyW92sht8jF3jclsrHkOqBrubCTNIWiwTRhFJZ5PmGzDSHJdIx1afmUeqWVEN5OauGLvz4LCEp-TS0ycoCRtIcnZVGX153R7EL5TdZX9_e8ZxzdUM-73EU1l-yRAd36YtWvbyseQnAhsLa7yui4qq79SaNCbA9RCrGotq8g6HKc0SGkpi226k1dtBHXju5ZLHeJhj8DkT0uSXUFN560FLsQkbs0LwY39blHt4S9ZnulwSU6Z7e1r8Dpab495gOkGVGpAi1_e5-NW-v9lllSU7LwlklA4FxkCjyaN9BUgnaWuTNfxDHRcRloNW5o8nYgusb_yXv2HYMsmkaW71Ohzr21bsTY-qWFl5XwoQYf36BXPAlZBs0sn5x6CDAwp4nUUpr-VKViyyjz0xOwIQKYDTqQ55ReueT6f_oRQuWqHaPNZtbd5XBdunv2wEkunYYnSIsY6juCPjcRVXc_tcT7J71Vd_4HPiCBQrtYX0W6wmWYkQl4DsI98jzYI5FXFLpAMWU3lP0KfFqehkCB-zhPig_C2xId2mQMqj7MOx_w=="
+                    },
+                    {
+                      "function_call": {
+                        "id": "adk-a92451ce-dce8-4199-a0f2-f84ae74f87c3",
+                        "args": {
+                          "location": "46.8137431,-71.2084061",
+                          "dateutc": "2025-11-23T20:00:00.000Z"
+                        },
+                        "name": "get_weather_data"
+                      }
+                    },
+                    {
+                      "function_call": {
+                        "id": "adk-7c4c2a24-b398-45f1-ac8c-c65ef9f50ccc",
+                        "args": {
+                          "location": "45.5031824,-73.5698065",
+                          "dateutc": "2025-11-24T20:00:00.000Z"
+                        },
+                        "name": "get_weather_data"
+                      }
+                    }
+                  ],
+                  "role": "model"
+                }
+              },
+              {
+                "author": "agents",
+                "content": {
+                  "parts": [
+                    {
+                      "function_response": {
+                        "id": "adk-9407a1b3-2b0e-4676-906c-6e800152fb1c",
+                        "name": "get_weather_data",
+                        "response": {
+                          "version": "3.0",
+                          "status": "OK",
+                          "temperature:celcius": -0.6,
+                          "precip:mm": 1.83,
+                          "sunrise:sql": "2025-11-22T11:58:00Z",
+                          "sunset:sql": "2025-11-22T21:04:00Z"
+                        }
+                      }
+                    },
+                    {
+                      "function_response": {
+                        "id": "adk-a92451ce-dce8-4199-a0f2-f84ae74f87c3",
+                        "name": "get_weather_data",
+                        "response": {
+                          "version": "3.0",
+                          "status": "OK",
+                          "temperature:celcius": -4.9,
+                          "precip:mm": 0.0,
+                          "sunrise:sql": "2025-11-23T11:59:00Z",
+                          "sunset:sql": "2025-11-23T21:03:00Z"
+                        }
+                      }
+                    },
+                    {
+                      "function_response": {
+                        "id": "adk-7c4c2a24-b398-45f1-ac8c-c65ef9f50ccc",
+                        "name": "get_weather_data",
+                        "response": {
+                          "version": "3.0",
+                          "status": "OK",
+                          "temperature:celcius": 0.3,
+                          "precip:mm": 0.0,
+                          "sunrise:sql": "2025-11-24T12:06:00Z",
+                          "sunset:sql": "2025-11-24T21:16:00Z"
+                        }
+                      }
+                    }
+                  ],
+                  "role": "user"
+                }
+              }
+            ]
+          },
+          "creation_timestamp": 1763736121.618367
+        }
+      ],
+      "session_input": {
+        "app_name": "planner_agent",
+        "user_id": "user"
+      },
+      "creation_timestamp": 1763736203.2224362
+    }
+  ],
+  "creation_timestamp": 1763736197.120939
+}
